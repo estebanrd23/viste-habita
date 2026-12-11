@@ -1,0 +1,329 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.fondo{
+    background-image: url(./img/_.jpeg);
+    text-align: center;
+}
+
+.nombre{
+    color:beige;
+    font-size:  85px;
+    font-family: forum;
+    text-decoration: underline;
+    padding:50px;
+    text-align: center;
+    border-radius: 80px;
+    
+}
+
+form{
+    font-size: 30px;
+    color: white;
+    label{
+        border-radius: 50px;
+        text-decoration-color: gray;
+    }   
+    input{
+        font-size:  17px;
+    }
+    button{
+        background-color: aquamarine;
+    }
+}
+
+.Fondo{
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: auto 1fr auto;
+    background-image: url(./img/Fondo.jpg)
+}
+
+header{
+    text-align: center;
+    font-size: 25px;
+    h1{
+       font-size: 75px;
+       color:white;
+    }
+    nav{
+        display:flex;
+        justify-content:space-between;
+        gap: 30px;
+        padding: 40px;
+        a{
+            color:white;
+            text-decoration: none;
+        }
+    }
+    .logo{
+    }
+    img{
+        width: 45%;
+        height: 5%;
+    }
+}
+
+div{
+    text-align: center;
+    font-size: 25px;
+       p{
+    color:white;
+   }
+   li{
+    color:white;
+    b{
+        color:black;
+        text-decoration:underline;
+    }
+   }
+}
+
+.productos{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 40px;
+    
+}
+
+.elementos{
+    img{
+        height: 180px;
+        width: 180px;
+    }
+    p{
+        color: white;
+        font-size: 20px;
+    }
+    button{
+        border-radius: 25px;
+        color:red;
+    }
+
+}
+
+#boton-accion{
+    display: none;
+}
+
+#respuesta{
+    display: block;
+}
+
+
+
+
+
+.contacto-contenedor {
+  display: flex;
+  flex-wrap: wrap;        /* Permite que bajen si no entran en pantallas chicas */
+  justify-content: center; /* Centra los bloques */
+  gap: 25px;              /* Espacio entre cada bloque */
+  background-color: #222;
+  color: #fff;
+  font-family: sans-serif;
+  padding: 15px;
+}
+
+.contacto-item {
+  display: flex;
+  align-items: center;    /* Alinea verticalmente el ícono y el texto */
+  gap: 10px;              /* Espacio entre el ícono y el texto */
+  font-size: 16px;
+}
+
+/* Color y tamaño de los íconos */
+.contacto-item i {
+  font-size: 20px;
+  color: #25D366;         /* Verde estilo WhatsApp, podés cambiarlo */
+}
+
+/* Quitar el subrayado de los enlaces de teléfono y WhatsApp */
+.contacto-item a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.contacto-item a:hover {
+  text-decoration: underline;
+
+}
+
+@media (max-width: 768px) {
+    .contenedor1 {
+        width: 90%;
+        max-width: 400px;
+        margin: 20px auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    /* Hace que las cajas de texto ocupen todo el ancho sin salirse */
+    .contenedor1 input[type="text"],
+    .contenedor1 input[type="date"],
+    .contenedor1 input[type="email"],
+    .contenedor1 input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        margin-bottom: 10px;
+        box-sizing: border-box;
+        font-size: 16px; /* Evita que el celular haga zoom automático al escribir */
+    }
+
+    /* Agranda el botón para facilitar el toque en pantalla táctil */
+    .contenedor1 button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 15px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contenedor2 {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    /* Acomoda los enlaces del menú en columna o centrados */
+    .contenedor2 nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        margin-top: 15px;
+    }
+
+    /* Apila los productos uno debajo del otro */
+    .productos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    /* Ajusta cada tarjeta de producto al ancho del celular */
+    .elementos {
+        width: 100%;
+        max-width: 350px;
+        box-sizing: border-box;
+        text-align: center;
+        padding: 15px;
+    }
+
+    /* Ajusta las fotos de la ropa y accesorios */
+    .elementos img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    /* Hace el botón de comprar fácil de tocar */
+    .elementos button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 10px;
+    }
+
+    /* Apila los datos de contacto en el footer */
+    .contacto-contenedor {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .contenedor3 {
+        width: 90%;
+        max-width: 400px;
+        margin: 30px auto;
+        padding: 20px;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    .contenedor3 .logo {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    /* Evita que el logo se vea pixelado o gigante en celular */
+    .contenedor3 .logo img {
+        width: 60%;
+        max-width: 200px;
+        height: auto;
+        border-radius: 50%; /* Opcional: quita esta línea si tu logo es cuadrado */
+        margin-bottom: 10px;
+    }
+
+    /* Convierte los enlaces en botones fáciles de tocar con el dedo */
+    .contenedor3 .logo a {
+        display: inline-block;
+        width: 80%;
+        padding: 10px;
+        text-decoration: none;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contenedor4 {
+        width: 92%;
+        max-width: 500px;
+        margin: 20px auto;
+        padding: 20px;
+        box-sizing: border-box;
+        text-align: left;
+    }
+
+    .contenedor4 h1 {
+        font-size: 26px;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .contenedor4 h2 {
+        font-size: 18px;
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+
+    .contenedor4 p {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .contenedor4 h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    /* Asegura que las viñetas se vean y tengan espacio entre sí */
+    .contenedor4 ul {
+        padding-left: 20px;
+        list-style-type: disc;
+    }
+
+    .contenedor4 li {
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 12px; /* Reemplaza a los <br> entre elementos */
+    }
+}
+
+
+
+
+
